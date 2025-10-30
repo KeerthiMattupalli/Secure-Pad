@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "location": {
+      "value": "eastus"
+    },
+    "containerAppsEnvironmentName": {
+      "value": "${AZURE_ENV_NAME}-env"
+    },
+    "containerRegistryName": {
+      "value": "${AZURE_ENV_NAME}registry"
+    },
+    "keyVaultName": {
+      "value": "${AZURE_ENV_NAME}-kv"
+    },
+    "logAnalyticsWorkspaceName": {
+      "value": "${AZURE_ENV_NAME}-logs"
+    },
+    "applicationInsightsName": {
+      "value": "${AZURE_ENV_NAME}-insights"
+    },
+    "managedIdentityName": {
+      "value": "${AZURE_ENV_NAME}-id"
+    },
+    "cosmosAccountName": {
+      "value": "${AZURE_ENV_NAME}-db"
+    },
+    "staticWebAppName": {
+      "value": "${AZURE_ENV_NAME}-web"
+    }
+  }
+}

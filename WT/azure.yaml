@@ -1,0 +1,22 @@
+name: secure-pad
+metadata:
+  template: secure-pad@0.0.1-beta
+
+services:
+  secure-pad-api:
+    project: ./server
+    language: js
+    host: containerapp
+    docker:
+      path: ./Dockerfile
+      context: ./server
+    env:
+      - name: MONGODB_URI
+        keyVaultReference: mongodb-connection-string
+
+  secure-pad-web:
+    project: .
+    language: js
+    host: staticwebapp
+    dist: dist
+    api: secure-pad-api
